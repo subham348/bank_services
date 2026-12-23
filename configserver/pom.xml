@@ -70,7 +70,7 @@
 				<version>3.5.2</version>
 				<configuration>
 					<to>
-						<image>subham348/${project.artifactId}:s6</image>
+						<image>subham348/${project.artifactId}:s7</image>
 					</to>
 				</configuration>
 			</plugin>
